@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DM Notifier for Google Chat™</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1 data-i18n="optionsHeading"></h1>
+    <p class="hint" data-i18n="optionsHint"></p>
+    <form id="settings">
+      <div class="field field-checkbox">
+        <label><input id="special" type="checkbox"><span data-i18n="specialLabel"></span></label>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="opening" data-i18n="openingLabel"></label>
+          <input id="opening" type="text">
+        </div>
+        <div class="field">
+          <label for="closing" data-i18n="closingLabel"></label>
+          <input id="closing" type="text">
+        </div>
+      </div>
+      <div class="field">
+        <label for="ignored" data-i18n="ignoredLabel"></label>
+        <textarea id="ignored" rows="4"></textarea>
+      </div>
+      <div class="actions">
+        <button type="submit" class="primary" data-i18n="save"></button>
+        <button type="button" id="reset" class="secondary" data-i18n="reset"></button>
+        <button type="button" id="test" class="secondary" data-i18n="testNotification"></button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="privacy" data-i18n="privacyNote"></p>
+  </main>
+  <script src="classify.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

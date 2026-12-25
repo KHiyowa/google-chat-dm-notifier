@@ -1,0 +1,22 @@
+{
+  "extensionName": { "message": "DM Notifier for Google Chat™" },
+  "extensionDescription": { "message": "Google Chat™ のダイレクトメッセージ通知を専用サウンドと強調通知で目立たせ、括弧や除外語フィルターで判別します。" },
+  "actionTitle": { "message": "DM 通知設定を開く" },
+  "optionsTitle": { "message": "DM Notifier for Google Chat™ 設定" },
+  "optionsHeading": { "message": "DM 通知設定" },
+  "optionsHint": { "message": "タイトル末尾に対応する括弧付きのスペース名がなく、除外語を含まない通知を DM として特別扱いします。" },
+  "specialLabel": { "message": "DM を特別扱いする" },
+  "openingLabel": { "message": "開始括弧" },
+  "closingLabel": { "message": "終了括弧" },
+  "ignoredLabel": { "message": "除外語（カンマ、読点または改行区切り）" },
+  "save": { "message": "保存" },
+  "saved": { "message": "保存しました" },
+  "reset": { "message": "初期設定に戻す" },
+  "resetDone": { "message": "初期設定に戻しました" },
+  "testNotification": { "message": "テスト DM 通知を送信" },
+  "testNotificationSent": { "message": "テスト通知を送信しました" },
+  "testNotificationTitle": { "message": "テスト DM 通知" },
+  "testNotificationBody": { "message": "これはサウンド付きの DM 強調通知のサンプルです。" },
+  "notificationOk": { "message": "OK" },
+  "privacyNote": { "message": "通知の判定処理はすべてブラウザー内でローカルに完結し、メッセージ内容や個人データを外部サーバーへ送信することはありません。" }
+}

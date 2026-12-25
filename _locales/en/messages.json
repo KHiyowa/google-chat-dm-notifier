@@ -1,0 +1,22 @@
+{
+  "extensionName": { "message": "DM Notifier for Google Chat™" },
+  "extensionDescription": { "message": "Make Google Chat™ direct message notifications stand out with a custom sound, persistent alerts, and configurable filters." },
+  "actionTitle": { "message": "Open DM Notifier settings" },
+  "optionsTitle": { "message": "DM Notifier for Google Chat™ Settings" },
+  "optionsHeading": { "message": "DM notification settings" },
+  "optionsHint": { "message": "Notifications whose titles do not end with a matching bracketed space name are treated as direct messages unless they contain an excluded word." },
+  "specialLabel": { "message": "Treat direct messages as special" },
+  "openingLabel": { "message": "Opening brackets" },
+  "closingLabel": { "message": "Closing brackets" },
+  "ignoredLabel": { "message": "Excluded words (separated by commas, Japanese commas, or newlines)" },
+  "save": { "message": "Save" },
+  "saved": { "message": "Saved" },
+  "reset": { "message": "Reset to defaults" },
+  "resetDone": { "message": "Reset to default settings" },
+  "testNotification": { "message": "Send test DM notification" },
+  "testNotificationSent": { "message": "Test notification sent" },
+  "testNotificationTitle": { "message": "Test DM Notification" },
+  "testNotificationBody": { "message": "This is a sample direct message alert with sound." },
+  "notificationOk": { "message": "OK" },
+  "privacyNote": { "message": "All notification filtering runs locally in your browser. No message content or personal data is sent to external servers." }
+}
